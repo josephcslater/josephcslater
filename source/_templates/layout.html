@@ -1,0 +1,8 @@
+{% extends "!layout.html" %}
+{% block extrahead %}
+  {{ super() }}
+  <link rel="alternate" type="application/atom+xml" title="Site updates (Atom)" href="{{ pathto('atom.xml', 1) }}" />
+  <link rel="alternate" type="application/rss+xml" title="Site updates (RSS)" href="{{ pathto('rss.xml', 1) }}" />
+  <link rel="alternate" type="application/atom+xml" title="Software releases (Atom)" href="{{ pathto('releases-atom.xml', 1) }}" />
+  <link rel="alternate" type="application/rss+xml" title="Software releases (RSS)" href="{{ pathto('releases-rss.xml', 1) }}" />
+{% endblock %}
